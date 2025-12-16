@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+  <h2>Page Content</h2>
+  
+  <!-- The Control Panel -->
+  <xalt-controls></xalt-controls>
+  
+  <!-- 
+    1. Include the Scripts 
+       (In production, these would be your CDN URLs)
+       Load Controls separately from Widget if needed.
+  -->
+  <script src="http://localhost:4173/xalt-controls.js" async></script>
+  <script src="http://localhost:4173/xalt-widget.js" async></script>
+
+  <!-- 
+    2. Place the Widget 
+  -->
+  <xalt-widget event-id="123" secret-key="qqq"></xalt-widget>
+  <xalt-widget event-id="456" secret-key="xxx"></xalt-widget>
+  <xalt-widget event-id="789" secret-key="xxx"></xalt-widget>
+</body>
+
+</html>
